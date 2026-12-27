@@ -28,7 +28,7 @@ For the sample picture `samples/dog.jpg`, it writes: *"A brown dog with a ball i
 
 ## Quick start
 
-**You need:** [Python](https://www.python.org/downloads/) 3.9, 3.10 or 3.11, [Node.js](https://nodejs.org) 18 or newer, [Git](https://git-scm.com) and about 5 GB of free disk space. Newer Python versions can't install the TensorFlow version this project uses.
+**You need:** [Python](https://www.python.org/downloads/) 3.10 or 3.11, [Node.js](https://nodejs.org) 18 or newer, [Git](https://git-scm.com) and about 5 GB of free disk space. Newer Python versions can't install the TensorFlow version this project uses.
 
 **On Windows,** run these commands in Command Prompt. PowerShell blocks `npm` by default.
 
@@ -41,7 +41,7 @@ For the sample picture `samples/dog.jpg`, it writes: *"A brown dog with a ball i
    cd caption-generator
    ```
 
-2. Install the server. This downloads about 750 MB (more on Linux), so the time depends on your connection. Replace `3.11` if you have 3.9 or 3.10.
+2. Install the server. This downloads about 670 MB (more on Linux), so the time depends on your connection. Replace `3.11` if you have 3.10.
 
    Windows:
 
