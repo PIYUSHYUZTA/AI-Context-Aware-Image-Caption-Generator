@@ -1,6 +1,7 @@
 """Learning Module - Interactive educational content about AI image captioning."""
 import streamlit as st
 import numpy as np
+import pandas as pd
 from PIL import Image
 import plotly.graph_objects as go
 
