@@ -2,6 +2,7 @@
 
 import plotly.graph_objects as go
 import plotly.express as px
+import streamlit as st
 
 def show_performance_metrics():
     """Display professional performance comparison"""

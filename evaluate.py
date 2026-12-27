@@ -2,6 +2,7 @@ from nltk.translate.bleu_score import corpus_bleu
 from pickle import load
 from tensorflow.keras.models import load_model
 from tensorflow.keras.preprocessing.sequence import pad_sequences
+from tensorflow.keras.preprocessing.text import Tokenizer
 from numpy import argmax
 from tqdm import tqdm
 
