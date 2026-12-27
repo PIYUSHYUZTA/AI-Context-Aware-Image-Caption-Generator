@@ -4,7 +4,7 @@ This guide covers various deployment options for the AI Context-Aware Image Capt
 
 ## 📋 Prerequisites
 
-- **Python 3.8+**
+- **Python 3.10 or 3.11**
 - **Node.js 14+**
 - **Git**
 - **4GB+ RAM** (for AI models)
@@ -72,7 +72,7 @@ services:
 
 2. **Create Dockerfile (root directory):**
 ```dockerfile
-FROM python:3.9-slim
+FROM python:3.11-slim
 
 WORKDIR /app
 
@@ -237,7 +237,7 @@ sudo systemctl restart nginx
 
 1. **Create app.yaml:**
 ```yaml
-runtime: python39
+runtime: python311
 
 env_variables:
   PYTHONPATH: /srv
@@ -262,7 +262,7 @@ gcloud app deploy
 
 2. **Configure deployment:**
 ```bash
-az webapp up --name your-app-name --resource-group your-rg --runtime "PYTHON|3.9"
+az webapp up --name your-app-name --resource-group your-rg --runtime "PYTHON|3.11"
 ```
 
 3. **Set startup command:**
