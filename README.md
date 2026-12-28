@@ -121,7 +121,7 @@ The model sometimes writes a broken word. In a test with 20 photos, this happene
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). You can use, change and share the code, as long as you keep the license text with it.
 
 ## Author
 
