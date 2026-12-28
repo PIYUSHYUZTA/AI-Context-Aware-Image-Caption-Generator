@@ -22,9 +22,9 @@ For the sample picture `samples/dog.jpg`, it writes: *"A brown dog with a ball i
 
 ## Screenshot
 
-![AI Image Caption Generator screenshot](docs/screenshot.png)
+![The web page with a photo of a clock and an owl-shaped candle holder, and the caption "A clock sitting on top of a table next to a candle"](docs/screenshot.jpg)
 
-<!-- Placeholder image: replace docs/screenshot.png with a real screenshot and keep the same file name. -->
+Photo: [COCO dataset](https://cocodataset.org)
 
 ## Quick start
 
@@ -111,10 +111,13 @@ All requests are listed at <http://localhost:8000/api/docs>.
 - **"Failed to generate caption. Make sure the backend is running on port 8000":** check the terminal from step 3. The server has to stay open, and the first caption needs time to download the model.
 - **"Local models not available" in the server log:** that's expected. It refers to the optional CNN-LSTM model, and BLIP works without it.
 
+## Known limits
+
+The model sometimes writes a broken word. In a test with 20 photos, this happened in three captions, such as "frgg" for a frisbee and "broccole" for broccoli.
+
 ## What's next
 
 - Publish trained weights for the CNN-LSTM model, so the two models can be compared
-- Restore the visual design of the web page
 
 ## License
 
