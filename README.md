@@ -104,6 +104,16 @@ All requests are listed at <http://localhost:8000/api/docs>.
 - **Backend:** Python, FastAPI, Uvicorn, Pillow
 - **Frontend:** React 18, Create React App
 
+## Tests
+
+From the `caption-generator` folder:
+
+```bash
+venv/bin/python -m pytest tests
+```
+
+On Windows, start the command with `venv\Scripts\python` instead. The first run downloads the VGG16 model (about 550 MB). GitHub runs the same tests after every change, with Python 3.10 and 3.11.
+
 ## Troubleshooting
 
 - **"No matching distribution found for tensorflow==2.15.0":** your Python is too new. Install Python 3.11 and repeat step 2.
@@ -118,6 +128,10 @@ The model sometimes writes a broken word. In a test with 20 photos, this happene
 ## What's next
 
 - Publish trained weights for the CNN-LSTM model, so the two models can be compared
+
+## Contributing
+
+Bug reports, ideas and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to start.
 
 ## License
 
