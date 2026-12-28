@@ -178,4 +178,4 @@ pytest tests/ -v
 
 ---
 
-For more details, see the [README](README_PROFESSIONAL.md) and [Documentation](docs/).
+For more details, see the [README](README.md) and [Documentation](docs/).
