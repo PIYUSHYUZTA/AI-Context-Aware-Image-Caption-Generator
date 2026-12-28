@@ -305,45 +305,6 @@ def show_batch_evaluation():
     
     **Stay tuned!**
     """)
-    
-    # Mock data for demonstration
-    st.divider()
-    st.markdown("### 📊 Sample Batch Results")
-    
-    sample_data = {
-        'Image': [f'image_{i}.jpg' for i in range(1, 11)],
-        'BLEU-1': np.random.uniform(0.4, 0.9, 10),
-        'BLEU-4': np.random.uniform(0.2, 0.6, 10),
-        'METEOR': np.random.uniform(0.3, 0.7, 10),
-        'Word Overlap': np.random.uniform(0.5, 0.9, 10)
-    }
-    
-    df = pd.DataFrame(sample_data)
-    
-    st.dataframe(df, use_container_width=True, hide_index=True)
-    
-    # Visualizations
-    col1, col2 = st.columns(2)
-    
-    with col1:
-        fig = px.box(
-            df.melt(id_vars=['Image'], var_name='Metric', value_name='Score'),
-            x='Metric',
-            y='Score',
-            title='Metric Distribution',
-            color='Metric'
-        )
-        st.plotly_chart(fig, use_container_width=True)
-    
-    with col2:
-        fig = px.line(
-            df,
-            x='Image',
-            y=['BLEU-1', 'BLEU-4', 'METEOR'],
-            title='Metrics Across Images',
-            markers=True
-        )
-        st.plotly_chart(fig, use_container_width=True)
 
 
 def show_metrics_guide():

@@ -328,27 +328,6 @@ def show_training_metrics():
     
     st.info("📝 Training history will be displayed here once model training is complete with history logging enabled.")
     
-    # Mock training data for demonstration
-    st.markdown("### 📈 Sample Training Progress")
-    
-    epochs = list(range(1, 21))
-    train_loss = [2.5 - (i * 0.1) + np.random.uniform(-0.05, 0.05) for i in epochs]
-    val_loss = [2.6 - (i * 0.09) + np.random.uniform(-0.05, 0.05) for i in epochs]
-    
-    # Loss plot
-    fig = go.Figure()
-    fig.add_trace(go.Scatter(x=epochs, y=train_loss, mode='lines+markers',
-                            name='Training Loss', line=dict(color='#667eea')))
-    fig.add_trace(go.Scatter(x=epochs, y=val_loss, mode='lines+markers',
-                            name='Validation Loss', line=dict(color='#f093fb')))
-    fig.update_layout(
-        title='Training and Validation Loss',
-        xaxis_title='Epoch',
-        yaxis_title='Loss',
-        hovermode='x unified'
-    )
-    st.plotly_chart(fig, use_container_width=True)
-    
     # Training configuration
     st.markdown("### ⚙️ Training Configuration")
     

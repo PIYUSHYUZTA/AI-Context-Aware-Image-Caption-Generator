@@ -247,7 +247,7 @@ def show_feature_extraction():
         marker_color=['#667eea' if f > 0 else '#f093fb' for f in features]
     ))
     fig.update_layout(
-        title='Sample Feature Vector (First 100 dimensions)',
+        title='Example Feature Vector (random numbers, 100 of 4,096 dimensions)',
         xaxis_title='Feature Dimension',
         yaxis_title='Activation Value',
         showlegend=False,
@@ -519,7 +519,7 @@ def show_training_process():
         marker=dict(size=8)
     ))
     fig.update_layout(
-        title='Training Loss Over Time',
+        title='Example of a Training Loss Curve (made-up numbers)',
         xaxis_title='Epoch',
         yaxis_title='Loss',
         hovermode='x unified',
